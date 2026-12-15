@@ -1,24 +1,22 @@
-# Grounds Force Solutions website
+# Grounds Force Solutions — Website V2
 
-A responsive static website for Grounds Force Solutions, designed for deployment on Vercel.
+Mobile-first static website for Grounds Force Solutions, built for Vercel.
 
-## Included
-- Mobile-first layout and sticky navigation
-- Animated radar sweep centred on Harare, with the service-area markers
-- Service cards, advertised borehole packages, 5000L tank promotion and project gallery
-- WhatsApp quote form (opens a pre-filled message; the visitor confirms sending in WhatsApp)
-- Tap-to-call and WhatsApp links
-- Supplied company logo and photos, plus a generated hero visual
+## Version 2 updates
+- Keeps the navy, red and white Ground Force branding and supplied company logo.
+- Uses the company's uploaded drilling-truck photographs and original promotional artwork only; no stock or generated truck photography is used.
+- Adds an illustrative Zimbabwe coverage map and keeps the animated Harare radar sweep.
+- Improves mobile spacing, navigation, project gallery layout and fixed quick-contact dock.
+- Adds a WhatsApp quotation form that lets visitors choose either business WhatsApp line. The visitor reviews and sends the message in WhatsApp.
+- Updates contact details to 078 571 9496 and 078 445 9058, and address to 108 Westgate Hre Drive, Harare.
+- Adds page metadata, social sharing metadata, LocalBusiness structured data, robots.txt and sitemap.xml.
 
-## Deploy to Vercel
-1. Extract the ZIP file.
-2. In Vercel, choose **Add New → Project** and import/upload the `ground-force-website` folder (or push it to a Git repository and import that repository).
-3. Framework preset: **Other**. Build command: leave blank. Output directory: `.`.
-4. Deploy.
+## Deploy on Vercel
+1. Extract this ZIP.
+2. In the existing Vercel project, upload the extracted project folder or push these files to the connected GitHub repository.
+3. Keep Framework Preset as **Other**, Build Command blank, and Output Directory `.`.
+4. Deploy. The existing Vercel project and URL can remain unchanged.
 
-No build step or environment variables are required.
-
-## Details to confirm before publishing
-- The supplied advert shows `+263 78 477 6198`; this is the number currently used for the call and WhatsApp buttons.
-- Package prices are transcribed from the supplied advert: Class 6 $800 + $20/m; Class 9 $950 + $25/m; Class 10 $1,100 + $30/m. Confirm package inclusions and current prices before publishing.
-- Coverage distances are the straight-line estimates shown in the supplied website screenshots, not road distances.
+## Notes
+- The map is an illustrative coverage graphic, not a navigation/GIS map.
+- Advertised package prices are retained from the supplied website: Class 6 $800 + $20/m; Class 9 $950 + $25/m; Class 10 $1,100 + $30/m. Confirm current prices and inclusions before relying on them.

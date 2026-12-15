@@ -3,3 +3,73 @@
 @media(max-width:800px){.topline{font-size:8px;letter-spacing:.7px}.topline span:nth-child(2){display:none}.site-header{height:76px;padding:7px 5%;justify-content:space-between}.brand{min-width:0;gap:7px}.brand img{width:112px;height:59px}.brand span{font-size:7px}.menu-toggle{display:flex;flex-direction:column;gap:5px;padding:10px}.menu-toggle i{display:block;width:23px;height:2px;background:white;border-radius:3px}.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#07143b;padding:12px 5% 20px;align-items:stretch;flex-direction:column;gap:3px;box-shadow:0 15px 20px #0003}.nav.open{display:flex}.nav a{font-size:14px}.header-actions{display:none}.hero{min-height:780px;align-items:flex-start}.hero-photo{background-position:62% center}.hero-shade{background:linear-gradient(180deg,rgba(4,12,36,.95) 0%,rgba(4,12,36,.8) 43%,rgba(4,12,36,.2) 100%)}.hero-copy{width:100%;padding:58px 6% 0}.hero h1{font-size:clamp(53px,12vw,76px)}.hero-lead{font-size:16px;max-width:400px}.proof-row{gap:14px;margin-top:26px}.proof-row div{padding-right:13px}.proof-row b{font-size:14px}.proof-row span{font-size:9px}.hero-radar{width:270px;height:270px;top:auto;bottom:45px;right:50%;transform:translateX(50%)}.hero-radar .radar-point{font-size:9px}.hero-radar .radar-point small{font-size:8px}.scroll-cue{display:none}.section{padding:65px 6%}.section-intro{display:block}.section-intro>p:last-child{max-width:400px}.service-grid{grid-template-columns:repeat(2,1fr);gap:12px}.service-card{padding:21px 18px}.service-card h3{font-size:17px}.service-card p{font-size:12px;min-height:85px}.dark-section{grid-template-columns:1fr;gap:35px}.process-heading{max-width:500px}.steps article{grid-template-columns:52px 1fr}.steps article>span{font-size:30px}.price-grid{grid-template-columns:1fr;max-width:450px;gap:14px}.price-card.featured{transform:none}.tank-promo{grid-template-columns:1fr;gap:28px}.tank-image{order:2}.tank-copy{order:1}.coverage{grid-template-columns:1fr;gap:38px}.coverage-visual{order:-1}.large-radar{width:min(380px,90vw)}.projects-heading{align-items:flex-start;gap:20px;flex-direction:column}.gallery{grid-template-columns:1fr 1fr}.gallery-large{grid-column:1/-1}.gallery figure{min-height:220px}.gallery img{min-height:220px}.quote-section{grid-template-columns:1fr;gap:30px}.footer-main{grid-template-columns:1fr 1fr;gap:30px}}
 @media(max-width:480px){.topline{height:25px}.topline span:last-child{font-size:7px}.brand img{width:100px;height:54px}.brand span{font-size:6px;letter-spacing:1px}.hero{min-height:760px}.hero-copy{padding-top:45px}.hero h1{font-size:55px;letter-spacing:-2px}.hero-lead{font-size:15px}.hero-buttons .btn{padding:13px 15px;font-size:12px}.proof-row{gap:9px}.proof-row div{padding-right:9px}.proof-row b{font-size:12px}.proof-row span{font-size:8px}.hero-radar{width:245px;height:245px;bottom:40px}.section h2{letter-spacing:-1.8px}.service-grid{grid-template-columns:1fr}.service-card p{min-height:0}.service-card{padding:22px}.coverage-list{gap:0 14px}.coverage-list div{font-size:11px}.gallery{grid-template-columns:1fr}.gallery-large{grid-column:auto}.gallery figure{min-height:245px}.gallery img{min-height:245px}.quote-form{padding:20px;grid-template-columns:1fr}.quote-form .wide,.submit-btn,.form-note{grid-column:1}.footer-main{grid-template-columns:1fr 1fr;gap:25px}.footer-main>div:first-child,.footer-cta{grid-column:1/-1}.footer-bottom{gap:12px;flex-wrap:wrap}.floating-wa{width:49px;height:49px;right:15px;bottom:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Version 2 refinements: original Ground Force imagery, map panel and mobile-first controls */
+.hero-photo{background-image:url('assets/gf-rig-green-truck.jpeg');background-position:center 48%;}
+.hero-shade{background:linear-gradient(90deg,rgba(4,12,36,.97) 0%,rgba(4,12,36,.84) 34%,rgba(4,12,36,.32) 68%,rgba(4,12,36,.56) 100%)}
+.radar-sweep{background:conic-gradient(from 0deg,transparent 0deg,transparent 290deg,rgba(255,25,48,.08) 315deg,rgba(255,25,48,.42) 350deg,rgba(255,25,48,.08) 359deg,transparent 360deg);filter:drop-shadow(0 0 10px rgba(255,35,55,.25))}
+.radar-sweep:after{height:2px;background:linear-gradient(90deg,#ff2637,#ff7781 65%,transparent);box-shadow:0 0 18px #ff273b}
+.zimbabwe-map-card{width:min(100%,470px);padding:22px 22px 17px;background:#07143b;border:1px solid #193d8d;border-radius:22px;box-shadow:0 20px 55px rgba(7,20,59,.2);color:#fff;margin-bottom:28px;overflow:hidden}
+.map-heading{display:flex;align-items:center;gap:9px;font-size:10px;font-weight:900;letter-spacing:1.5px;color:#e9efff}
+.map-heading small{margin-left:auto;color:#ff858b;font-size:9px;letter-spacing:1px}
+.zimbabwe-map{display:block;width:100%;height:auto;max-height:360px;margin:8px auto 0;overflow:visible}
+.zim-outline{fill:#12316f;stroke:#7dbaff;stroke-width:3;stroke-linejoin:round}
+.map-gridline{fill:none;stroke:#5d92d8;stroke-width:1;stroke-dasharray:4 7;opacity:.35}
+.map-pin{fill:#f3293b;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 0 5px rgba(255,35,55,.8))}
+.map-harare{r:10;fill:#ff2637;stroke:#fff;stroke-width:3}
+.zimbabwe-map text{fill:#f5f7ff;font:700 10px 'DM Sans',sans-serif;paint-order:stroke;stroke:#07143b;stroke-width:3px;stroke-linejoin:round}
+.zimbabwe-map-card>p{margin:0;color:#c6d4f0;font-size:11px;line-height:1.5}
+.gallery{grid-template-columns:repeat(3,minmax(0,1fr));}
+.gallery figure{min-width:0;min-height:300px}
+.gallery img{min-height:300px;object-fit:cover;object-position:center}
+.gallery figure.gallery-large{grid-column:span 2}
+.gallery figure:nth-child(3n+2) img{object-position:center 35%}
+.mobile-contact-dock{display:none}
+@media(max-width:800px){
+  html{scroll-padding-top:78px}
+  body{padding-bottom:66px}
+  .site-header{height:72px;padding:6px 4.5%;}
+  .brand img{width:108px;height:57px}
+  .nav{top:72px;max-height:calc(100vh - 72px);overflow:auto}
+  .hero{min-height:760px;min-height:clamp(700px,105svh,820px)}
+  .hero-photo{background-position:58% center}
+  .hero-copy{padding:46px 6% 0}
+  .hero-radar{bottom:34px;width:min(270px,74vw);height:min(270px,74vw)}
+  .section{padding:58px 5.5%}
+  .coverage{gap:30px}
+  .zimbabwe-map-card{width:100%;max-width:440px;margin-bottom:22px}
+  .large-radar{width:min(330px,86vw)}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .gallery figure,.gallery img{min-height:235px}
+  .gallery figure.gallery-large{grid-column:1/-1}
+  .quote-form{gap:13px}
+  .mobile-contact-dock{position:fixed;z-index:70;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:9px max(12px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:rgba(7,20,59,.97);border-top:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px)}
+  .mobile-contact-dock a{display:flex;align-items:center;justify-content:center;min-height:42px;border-radius:10px;background:#d71920;color:#fff;font-size:12px;font-weight:900}
+  .mobile-contact-dock a:nth-child(2){background:#17a957}
+  .mobile-contact-dock a:nth-child(3){background:#0c347f;border:1px solid #4776c4}
+  .floating-wa{bottom:82px}
+}
+@media(max-width:480px){
+  .topline{padding:0 4%;font-size:7px;letter-spacing:.7px}
+  .hero{min-height:740px;min-height:calc(100svh - 97px);}
+  .hero h1{font-size:clamp(48px,13vw,58px);letter-spacing:-2px}
+  .hero-lead{max-width:330px;font-size:14px}
+  .proof-row{gap:8px}
+  .proof-row div{padding-right:8px}
+  .proof-row b{font-size:12px}
+  .proof-row span{font-size:8px}
+  .hero-radar{width:238px;height:238px;bottom:30px}
+  .radar-point{font-size:8px}
+  .radar-point small{font-size:7px}
+  .coverage-list{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr}
+  .gallery figure.gallery-large{grid-column:auto}
+  .gallery figure,.gallery img{min-height:245px}
+  .quote-form{grid-template-columns:1fr;padding:20px}
+  .quote-form label,.quote-form .wide,.submit-btn,.form-note{grid-column:1}
+  .contact-mini a{font-size:19px}
+  .zimbabwe-map-card{padding:17px 15px 14px;border-radius:17px}
+  .zimbabwe-map{max-height:315px}
+  .mobile-contact-dock a{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.radar-sweep,.pin{animation:none!important}}
