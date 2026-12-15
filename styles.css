@@ -257,3 +257,68 @@
   }
   .proof-row { margin-top: 20px; }
 }
+
+
+/* APPROVED HERO — real truck photograph + dimensional Zimbabwe provincial map + live radar. */
+.hero { min-height: 650px; }
+.hero-photo { background-image:url('assets/gf-rig-green-truck.jpeg'); background-size:cover; background-position:center 48%; }
+.hero-shade { background:linear-gradient(90deg,rgba(3,10,30,.96) 0%,rgba(3,10,30,.86) 29%,rgba(3,10,30,.34) 58%,rgba(3,10,30,.42) 100%); }
+.hero-copy { width:49%; max-width:650px; padding-top:82px; padding-bottom:90px; }
+.hero-radar {
+  position:absolute; right:1.5%; top:50%; transform:translateY(-50%);
+  width:min(610px,49vw); height:min(610px,49vw); z-index:3;
+  border:0; border-radius:50%; background:radial-gradient(circle,rgba(3,28,75,.12),rgba(2,12,38,.04) 64%,transparent 72%);
+  box-shadow:none; overflow:visible; isolation:isolate;
+}
+.hero-zimbabwe-map {
+  position:absolute; z-index:2; inset:4%; width:92%; height:92%; object-fit:contain;
+  opacity:.98; pointer-events:none; filter:drop-shadow(0 18px 14px rgba(0,0,0,.72)) drop-shadow(0 0 14px rgba(0,164,255,.62));
+  animation:map-float 6s ease-in-out infinite;
+}
+.radar-orbit { position:absolute; z-index:1; left:50%; top:50%; border:1px solid rgba(35,174,255,.52); border-radius:50%; transform:translate(-50%,-50%); pointer-events:none; }
+.orbit-one { width:98%; height:98%; box-shadow:0 0 18px rgba(0,150,255,.17),inset 0 0 18px rgba(0,150,255,.12); }
+.orbit-two { width:78%; height:78%; border-style:dashed; opacity:.72; animation:orbit-spin 38s linear infinite; }
+.orbit-three { width:58%; height:58%; opacity:.65; }
+.radar-ring { z-index:3; border-color:rgba(77,194,255,.5); }
+.ring-one { inset:17%; }.ring-two { inset:29%; }.ring-three { inset:41%; }
+.radar-cross { z-index:3; opacity:.7; }
+.radar-sweep { z-index:4; inset:1%; border-radius:50%; background:conic-gradient(from 0deg,transparent 0deg,transparent 300deg,rgba(0,159,255,.025) 318deg,rgba(0,174,255,.18) 350deg,rgba(255,35,55,.24) 358deg,transparent 360deg); animation:scan 6s linear infinite; }
+.radar-sweep:after { background:linear-gradient(90deg,#ff253a,#19baff 45%,transparent); box-shadow:0 0 16px #ff273b,0 0 26px #10aaff; }
+.map-harare-beacon { z-index:7; left:64%; top:43%; transform:translate(-50%,-50%); padding:8px 12px; border:1px solid rgba(255,67,82,.9); border-radius:9px; background:rgba(4,12,35,.82); box-shadow:0 0 0 4px rgba(255,35,55,.12),0 0 25px rgba(255,32,55,.75); gap:1px; white-space:nowrap; }
+.map-harare-beacon .pin { font-size:22px; line-height:1; }
+.map-harare-beacon b { font:900 13px Manrope,sans-serif; letter-spacing:1px; }
+.map-harare-beacon small { color:#8edaff; font-size:7px; letter-spacing:1.3px; font-weight:900; }
+.map-marker { position:absolute; z-index:6; display:flex; flex-direction:column; align-items:center; gap:3px; transform:translate(-50%,-50%); color:#fff; font:800 10px/1.1 'DM Sans',sans-serif; text-align:center; white-space:nowrap; text-shadow:0 2px 5px #00102d,0 0 8px #00102d; }
+.map-marker i { width:10px; height:10px; border:2px solid white; border-radius:50% 50% 50% 0; background:#ff2638; transform:rotate(-45deg); box-shadow:0 0 0 3px rgba(255,38,56,.18),0 0 13px #ff2638; animation:marker-pulse 2s ease-in-out infinite; }
+.m-vicfalls {left:15%;top:40%}.m-kariba {left:38%;top:31%}.m-chinhoyi {left:53%;top:30%}.m-bindura {left:69%;top:34%}.m-kadoma {left:42%;top:47%}.m-hwange {left:25%;top:51%}.m-bulawayo {left:35%;top:70%}.m-gweru {left:48%;top:60%}.m-kwekwe {left:54%;top:55%}.m-mutare {left:85%;top:54%}.m-rusape {left:77%;top:57%}.m-masvingo {left:65%;top:70%}.m-beitbridge {left:55%;top:88%}
+@keyframes map-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes orbit-spin {to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes marker-pulse {0%,100%{box-shadow:0 0 0 2px rgba(255,38,56,.18),0 0 9px #ff2638}50%{box-shadow:0 0 0 6px rgba(255,38,56,.08),0 0 18px #ff2638}}
+@media(max-width:1100px) and (min-width:801px) {
+ .hero-copy{width:48%;padding-left:5%;}.hero-radar{width:min(520px,49vw);height:min(520px,49vw);right:0;}
+ .map-marker{font-size:8px}.map-harare-beacon b{font-size:11px}
+}
+@media(max-width:800px) {
+ .hero{min-height:900px;min-height:max(900px,calc(100svh - 97px));align-items:flex-start;}
+ .hero-photo{background-position:58% 42%;}
+ .hero-shade{background:linear-gradient(180deg,rgba(3,10,30,.94) 0%,rgba(3,10,30,.78) 34%,rgba(3,10,30,.45) 59%,rgba(3,10,30,.68) 100%);}
+ .hero-copy{width:100%;max-width:none;padding:38px 6% 0;}
+ .hero h1{font-size:clamp(48px,12vw,60px);}
+ .hero-lead{max-width:340px;font-size:15px;margin:17px 0 18px;}
+ .hero-buttons .btn{padding:12px 15px;font-size:13px;}
+ .proof-row{margin-top:17px;gap:9px;}
+ .hero-radar{top:auto;left:50%;right:auto;bottom:12px;transform:translateX(-50%);width:min(390px,94vw);height:min(390px,94vw);}
+ .hero-zimbabwe-map{inset:5%;width:90%;height:90%;}
+ .map-marker{font-size:8px;gap:2px;}
+ .map-marker i{width:8px;height:8px;}
+ .map-harare-beacon{padding:5px 8px;}.map-harare-beacon b{font-size:10px;}.map-harare-beacon .pin{font-size:17px;}
+ .orbit-one{width:100%;height:100%;}.orbit-two{width:82%;height:82%;}.orbit-three{width:63%;height:63%;}
+}
+@media(max-width:480px) {
+ .hero{min-height:900px;min-height:max(900px,calc(100svh - 97px));}
+ .hero-copy{padding-top:32px;}.hero h1{font-size:clamp(46px,12.5vw,55px);letter-spacing:-2px;}
+ .hero-radar{width:min(360px,94vw);height:min(360px,94vw);bottom:13px;}
+ .map-marker{font-size:7px;}.map-marker i{width:7px;height:7px;}
+ .proof-row b{font-size:12px;}.proof-row span{font-size:8px;}
+}
+@media(prefers-reduced-motion:reduce){.hero-zimbabwe-map,.orbit-two,.map-marker i{animation:none!important}}
