@@ -322,3 +322,180 @@
  .proof-row b{font-size:12px;}.proof-row span{font-size:8px;}
 }
 @media(prefers-reduced-motion:reduce){.hero-zimbabwe-map,.orbit-two,.map-marker i{animation:none!important}}
+
+
+/* FINAL TRUCK PHOTO UPDATE: use the user's actual Ground Force drilling truck. */
+/* Desktop: wide composite keeps the full drill mast and truck visible behind the map. */
+.hero-photo {
+  background-image: url('assets/ground-force-real-truck-hero.webp') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  opacity: 1 !important;
+}
+
+/* iPhone: use the original portrait photograph for a clearer, natural crop. */
+@media (max-width: 800px) {
+  .hero-photo {
+    background-image: url('assets/ground-force-real-truck.webp') !important;
+    background-size: cover !important;
+    background-position: 56% 45% !important;
+    opacity: 1 !important;
+  }
+}
+
+
+/* DEFINITIVE HERO BACKGROUND FIX
+   Use an actual picture element so the user's truck photo loads independently
+   of CSS background-image rules and remains visible under the radar. */
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.hero-background-picture {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+.hero-background-picture img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 48% !important;
+  opacity: 1 !important;
+  filter: brightness(.78) contrast(1.06) !important;
+}
+.hero-photo { display: none !important; }
+.hero-shade {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  background: linear-gradient(90deg,
+    rgba(3, 10, 30, .88) 0%,
+    rgba(3, 10, 30, .72) 34%,
+    rgba(3, 10, 30, .34) 65%,
+    rgba(3, 10, 30, .48) 100%) !important;
+}
+.hero-copy, .scroll-cue { position: relative; z-index: 5 !important; }
+.hero-radar { z-index: 4 !important; }
+
+@media (max-width: 800px) {
+  .hero {
+    min-height: 930px !important;
+    min-height: max(930px, calc(100svh - 97px)) !important;
+    align-items: flex-start !important;
+  }
+  .hero-background-picture img {
+    object-position: 55% 42% !important;
+    filter: brightness(.72) contrast(1.05) !important;
+  }
+  .hero-shade {
+    background: linear-gradient(180deg,
+      rgba(3, 10, 30, .70) 0%,
+      rgba(3, 10, 30, .54) 38%,
+      rgba(3, 10, 30, .30) 66%,
+      rgba(3, 10, 30, .70) 100%) !important;
+  }
+  .hero-copy {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 38px 6% 0 !important;
+  }
+  .hero-radar {
+    top: auto !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: 22px !important;
+    transform: translateX(-50%) !important;
+    width: min(290px, 78vw) !important;
+    height: min(290px, 78vw) !important;
+    z-index: 4 !important;
+  }
+  .hero-zimbabwe-map {
+    inset: 5% !important;
+    width: 90% !important;
+    height: 90% !important;
+    object-fit: contain !important;
+    opacity: 1 !important;
+  }
+  .map-marker { font-size: 7px !important; }
+  .map-marker i { width: 7px !important; height: 7px !important; }
+}
+@media (max-width: 480px) {
+  .hero { min-height: 930px !important; }
+  .hero-radar {
+    width: min(276px, 76vw) !important;
+    height: min(276px, 76vw) !important;
+    bottom: 20px !important;
+  }
+}
+
+
+/* FINAL APPROVED TRUCK: use the green-and-blue drilling rig from the Vercel preview. */
+.hero-background-picture img {
+  object-position: center 48% !important;
+}
+@media (max-width: 800px) {
+  .hero-background-picture img {
+    object-position: 52% 43% !important;
+  }
+}
+
+
+/* ORIGINAL PHOTOGRAPH ONLY: no generated, reconstructed or stock truck image. */
+.hero-background-picture img {
+  object-fit: cover !important;
+  object-position: center center !important;
+  filter: brightness(.82) contrast(1.03) !important;
+}
+@media (max-width: 800px) {
+  .hero-background-picture img {
+    object-position: center center !important;
+  }
+}
+
+
+/* SINGLE-RADAR CLEANUP
+   Remove the oversized upper decorative radar rings. Keep one Zimbabwe map
+   radar composition with its map, Harare beacon, town markers and one scan sweep. */
+.hero-radar {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+.hero-radar > .radar-ring,
+.hero-radar > .radar-cross,
+.hero-radar > .radar-orbit {
+  display: none !important;
+}
+.hero-radar > .radar-sweep {
+  display: block !important;
+  inset: 4% !important;
+  border-radius: 50% !important;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 305deg,
+    rgba(0, 166, 255, .04) 325deg,
+    rgba(0, 166, 255, .18) 350deg,
+    rgba(255, 35, 55, .22) 358deg,
+    transparent 360deg
+  ) !important;
+  animation: scan 6s linear infinite !important;
+}
+.hero-radar > .radar-sweep::after {
+  display: block !important;
+}
+.hero-radar .hero-zimbabwe-map {
+  opacity: 1 !important;
+  filter: drop-shadow(0 18px 14px rgba(0,0,0,.72))
+          drop-shadow(0 0 14px rgba(0,164,255,.62)) !important;
+}
+@media (max-width: 800px) {
+  .hero-radar > .radar-sweep {
+    inset: 4% !important;
+  }
+}

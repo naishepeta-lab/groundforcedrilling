@@ -30,7 +30,11 @@
 
   <main>
     <section class="hero" aria-label="Borehole drilling in Harare">
-      <div class="hero-photo"></div><div class="hero-shade"></div>
+      <picture class="hero-background-picture" aria-hidden="true">
+        <source media="(max-width: 800px)" srcset="assets/gf-rig-green-truck.jpeg">
+        <img src="assets/gf-rig-green-truck.jpeg" alt="" fetchpriority="high">
+      </picture>
+      <div class="hero-photo" aria-hidden="true"></div><div class="hero-shade"></div>
       <div class="hero-copy">
         <p class="eyebrow">BOREHOLE DRILLING · HARARE</p>
         <h1>We drill.<br><em>You enjoy.</em></h1>

@@ -47,3 +47,40 @@ This ZIP keeps the existing website pages and supplied original Ground Force ass
 - Adds independent animated radar rings, sweep, Harare control beacon and service-town markers.
 - Responsive map/radar layout for iPhone and desktop.
 - The map is a visual coverage illustration; marker locations are indicative and do not imply live GPS tracking.
+
+
+## User-selected real truck background
+The homepage hero now uses the user's supplied Ground Force drilling truck photograph.
+Desktop uses a wide composition built from the full original portrait photo so the
+drilling mast and vehicle remain visible behind the Zimbabwe radar. Mobile uses the
+original portrait image directly for a natural iPhone crop. The previous logo, map,
+radar, navigation and page sections are retained.
+
+
+## Definitive truck background fix
+This update adds the user's real drilling truck photograph as an explicit HTML
+picture element in the homepage hero instead of relying only on CSS background-image.
+The desktop version uses the wide truck composition; the iPhone version uses the
+original portrait truck photo. Layering is explicitly set so the truck remains visible
+beneath the navy readability overlay, hero copy and Zimbabwe radar.
+
+
+## Green-and-blue truck background update
+The hero background now uses the green-and-blue drilling truck from the original
+website assets, matching the truck shown in the approved Vercel homepage preview.
+Desktop uses a wide composition derived from that exact truck photo; mobile uses
+the original portrait photo. The Zimbabwe radar and other homepage elements remain.
+
+
+## Original-photo-only correction
+The hero now references the original green drilling truck photograph directly
+(`assets/gf-rig-green-truck.jpeg`) on desktop and mobile. No generated or stock
+truck photograph is used. The supplied logo and map assets remain unchanged;
+radar rings, scanning and markers are website-code overlays.
+
+
+## Single radar layout
+Removed the oversized upper decorative radar rings and crosshair from the homepage.
+Kept one Zimbabwe map radar composition with the supplied map image, Harare beacon,
+town markers and a single animated scan sweep. The original company photos and logo
+remain the source assets.
